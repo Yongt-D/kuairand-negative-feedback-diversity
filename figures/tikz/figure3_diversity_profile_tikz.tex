@@ -1,0 +1,130 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usetikzlibrary{arrows.meta,calc,shapes.geometric}
+\definecolor{navy}{HTML}{17324D}
+\definecolor{blue}{HTML}{2A6F97}
+\definecolor{teal}{HTML}{0F766E}
+\definecolor{coral}{HTML}{C0392B}
+\definecolor{amber}{HTML}{C98A1C}
+\definecolor{ink}{HTML}{1E293B}
+\definecolor{muted}{HTML}{526C82}
+\definecolor{grid}{HTML}{D9E2EC}
+\definecolor{softteal}{HTML}{E6F5F2}
+\tikzset{
+  card/.style={rounded corners=4pt,draw=grid,fill=white,line width=.65pt},
+  cipt/.style={line width=1.25pt},
+  rowlabel/.style={anchor=east,font=\fontsize{7.1}{8.0}\selectfont,text=ink,align=right},
+  rowlabelbold/.style={anchor=east,font=\bfseries\fontsize{7.1}{8.0}\selectfont,text=teal!90!black,align=right},
+  numlabel/.style={anchor=west,font=\fontsize{6.8}{7.6}\selectfont\ttfamily,text=ink},
+  numlabelbold/.style={anchor=west,font=\bfseries\fontsize{6.8}{7.6}\selectfont\ttfamily,text=teal!90!black},
+  ticklabel/.style={font=\fontsize{6.5}{7.3}\selectfont,text=muted},
+  ptitle/.style={anchor=west,font=\bfseries\fontsize{8.5}{9.5}\selectfont,text=navy},
+}
+\newcommand{\cidiamond}[5]{%
+  \draw[cipt,draw=#5] (#2,#1)--(#4,#1);
+  \draw[draw=#5,line width=.8pt] (#2,#1-0.09)--(#2,#1+0.09);
+  \draw[draw=#5,line width=.8pt] (#4,#1-0.09)--(#4,#1+0.09);
+  \node[diamond,fill=#5,inner sep=1.7pt] at (#3,#1) {};
+}
+\newcommand{\cicircle}[5]{%
+  \draw[cipt,draw=#5] (#2,#1)--(#4,#1);
+  \draw[draw=#5,line width=.8pt] (#2,#1-0.09)--(#2,#1+0.09);
+  \draw[draw=#5,line width=.8pt] (#4,#1-0.09)--(#4,#1+0.09);
+  \fill[#5] (#3,#1) circle (2.2pt);
+}
+\newcommand{\cisquare}[5]{%
+  \draw[cipt,draw=#5] (#2,#1)--(#4,#1);
+  \draw[draw=#5,line width=.8pt] (#2,#1-0.09)--(#2,#1+0.09);
+  \draw[draw=#5,line width=.8pt] (#4,#1-0.09)--(#4,#1+0.09);
+  \fill[#5] (#3-0.075,#1-0.075) rectangle (#3+0.075,#1+0.075);
+}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \path[use as bounding box] (0,0) rectangle (18.4,10.75);
+
+  % Column header for numeric values
+  \node[anchor=west,font=\bfseries\fontsize{7.4}{8.2}\selectfont,text=navy] at (13.68,10.48) {Estimate [95\% CI]};
+
+  % Panel A: Entropy
+  \draw[card] (0.15,7.62) rectangle (18.25,10.22);
+  \node[fill=navy,text=white,rounded corners=2pt,font=\bfseries\fontsize{7.5}{8.5}\selectfont,minimum width=5.2mm,minimum height=5.2mm] at (0.55,9.82) {A};
+  \node[ptitle] at (0.95,9.82) {Entropy change};
+  \node[anchor=east,font=\fontsize{6.6}{7.5}\selectfont,text=muted] at (13.35,9.82) {higher = broader distribution};
+  \fill[softteal] (0.28,8.78) rectangle (18.12,9.34);
+  \node[rowlabelbold] at (5.85,9.06) {Category, fixed 20 valid ($n=167$)};
+  \node[rowlabel] at (5.85,8.30) {Creator, fixed 20 valid ($n=167$)};
+  \node[numlabelbold] at (13.68,9.06) {+0.0705 [+0.0138, +0.1277]};
+  \node[numlabel] at (13.68,8.30) {+0.0054 [-0.0056, +0.0197]};
+  \draw[grid,line width=.5pt] (6.150,7.95)--(6.150,9.42);
+  \node[ticklabel,anchor=north] at (6.150,7.92) {-0.05};
+  \draw[grid,line width=.5pt] (8.096,7.95)--(8.096,9.42);
+  \node[ticklabel,anchor=north] at (8.096,7.92) {0};
+  \draw[grid,line width=.5pt] (10.042,7.95)--(10.042,9.42);
+  \node[ticklabel,anchor=north] at (10.042,7.92) {0.05};
+  \draw[grid,line width=.5pt] (11.988,7.95)--(11.988,9.42);
+  \node[ticklabel,anchor=north] at (11.988,7.92) {0.10};
+  \draw[coral,dashed,line width=.85pt] (8.096,7.95)--(8.096,9.42);
+  \cidiamond{9.06}{8.631}{10.841}{13.067}{teal}
+  \cicircle{8.30}{7.880}{8.307}{8.862}{blue}
+
+  % Panel B: Richness
+  \draw[card] (0.15,3.58) rectangle (18.25,7.38);
+  \node[fill=navy,text=white,rounded corners=2pt,font=\bfseries\fontsize{7.5}{8.5}\selectfont,minimum width=5.2mm,minimum height=5.2mm] at (0.55,6.98) {B};
+  \node[ptitle] at (0.95,6.98) {Richness change};
+  \node[anchor=east,font=\fontsize{6.6}{7.5}\selectfont,text=muted] at (13.35,6.98) {higher = more distinct identifiers};
+  \fill[softteal] (0.28,6.01) rectangle (18.12,6.55);
+  \node[rowlabelbold] at (5.85,6.28) {Category, fixed 20 valid ($n=167$)};
+  \node[rowlabel] at (5.85,5.60) {Creator, fixed 20 valid ($n=167$)};
+  \node[rowlabel] at (5.85,4.92) {Category, rarefied to 20 ($n=127$)};
+  \node[rowlabel] at (5.85,4.24) {Creator, rarefied to 20 ($n=129$)};
+  \node[numlabelbold] at (13.68,6.28) {+0.563 [+0.126, +1.012]};
+  \node[numlabel] at (13.68,5.60) {+0.060 [-0.078, +0.246]};
+  \node[numlabel] at (13.68,4.92) {+0.287 [-0.099, +0.682]};
+  \node[numlabel] at (13.68,4.24) {-0.0078 [-0.0700, +0.0525]};
+  \draw[grid,line width=.5pt] (7.028,3.92)--(7.028,6.60);
+  \node[ticklabel,anchor=north] at (7.028,3.89) {0};
+  \draw[grid,line width=.5pt] (9.955,3.92)--(9.955,6.60);
+  \node[ticklabel,anchor=north] at (9.955,3.89) {0.5};
+  \draw[grid,line width=.5pt] (12.882,3.92)--(12.882,6.60);
+  \node[ticklabel,anchor=north] at (12.882,3.89) {1.0};
+  \draw[coral,dashed,line width=.85pt] (7.028,3.92)--(7.028,6.60);
+  \cidiamond{6.28}{7.764}{10.323}{12.952}{teal}
+  \cicircle{5.60}{6.572}{7.379}{8.465}{blue}
+  \cisquare{4.92}{6.447}{8.709}{11.020}{amber}
+  \cicircle{4.24}{6.618}{6.982}{7.335}{blue}
+
+  % Panel C: HHI
+  \draw[card] (0.15,0.74) rectangle (18.25,3.34);
+  \node[fill=navy,text=white,rounded corners=2pt,font=\bfseries\fontsize{7.5}{8.5}\selectfont,minimum width=5.2mm,minimum height=5.2mm] at (0.55,2.94) {C};
+  \node[ptitle] at (0.95,2.94) {Concentration (HHI) change};
+  \node[anchor=east,font=\fontsize{6.6}{7.5}\selectfont,text=muted] at (13.35,2.94) {lower = broader distribution};
+  \fill[softteal] (0.28,1.90) rectangle (18.12,2.46);
+  \node[rowlabelbold] at (5.85,2.18) {Category, fixed 20 valid ($n=167$)};
+  \node[rowlabel] at (5.85,1.42) {Creator, fixed 20 valid ($n=167$)};
+  \node[numlabelbold] at (13.68,2.18) {-0.0153 [-0.0291, -0.0020]};
+  \node[numlabel] at (13.68,1.42) {-0.00060 [-0.00192, +0.00042]};
+  \draw[grid,line width=.5pt] (6.550,1.07)--(6.550,2.52);
+  \node[ticklabel,anchor=north] at (6.550,1.04) {-0.03};
+  \draw[grid,line width=.5pt] (8.550,1.07)--(8.550,2.52);
+  \node[ticklabel,anchor=north] at (8.550,1.04) {-0.02};
+  \draw[grid,line width=.5pt] (10.550,1.07)--(10.550,2.52);
+  \node[ticklabel,anchor=north] at (10.550,1.04) {-0.01};
+  \draw[grid,line width=.5pt] (12.550,1.07)--(12.550,2.52);
+  \node[ticklabel,anchor=north] at (12.550,1.04) {0};
+  \draw[coral,dashed,line width=.85pt] (12.550,1.07)--(12.550,2.52);
+  \cidiamond{2.18}{6.736}{9.490}{12.155}{teal}
+  \cicircle{1.42}{12.167}{12.430}{12.634}{blue}
+
+  % Legend
+  \node[diamond,fill=teal,inner sep=1.7pt] at (0.60,0.32) {};
+  \node[anchor=west,font=\fontsize{6.6}{7.4}\selectfont,text=ink] at (0.85,0.32) {Fixed-20 category (95\% CI excludes 0)};
+  \fill[amber] (6.12,0.25) rectangle (6.27,0.40);
+  \node[anchor=west,font=\fontsize{6.6}{7.4}\selectfont,text=ink] at (6.42,0.32) {Rarefied-20 category (CI spans 0)};
+  \fill[blue] (10.90,0.32) circle (2.2pt);
+  \node[anchor=west,font=\fontsize{6.6}{7.4}\selectfont,text=ink] at (11.12,0.32) {Creator diversity (all CIs span 0)};
+  \draw[coral,dashed,line width=.85pt] (15.40,0.32)--(16.00,0.32);
+  \node[anchor=west,font=\fontsize{6.6}{7.4}\selectfont,text=ink] at (16.12,0.32) {Zero change};
+\end{tikzpicture}
+\end{document}

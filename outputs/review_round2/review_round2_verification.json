@@ -1,0 +1,27 @@
+{
+  "status": "pass",
+  "checks": {
+    "current_design_reproduced": true,
+    "calendar_calipers_complete": true,
+    "calendar_primary_has_169_unique_users": true,
+    "calendar_primary_within_24_hours": true,
+    "calendar_primary_exact_tab": true,
+    "fixed20_analysis_excludes_overlap": true,
+    "fixed30_analysis_excludes_overlap": true,
+    "pre_placebo_interval_contains_zero": true,
+    "pretrend_slope_interval_contains_zero": true,
+    "no_repeat_is_co_primary_141": true,
+    "record_and_batch_weighted_negative": true,
+    "fixed_record_results_negative": true,
+    "record_count_interval_contains_zero": true,
+    "truncated_before_repeat_negative": true,
+    "subsampling_all_negative": true,
+    "subsampling_clean_negative": true,
+    "all_candidate_mean_negative": true,
+    "nearest_clock_interval_contains_zero": true,
+    "new_figures_exist": true,
+    "new_tables_exist": true
+  },
+  "passed": 20,
+  "total": 20
+}

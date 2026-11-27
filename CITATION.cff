@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code or derived outputs, please cite the accompanying PLOS ONE article and this repository."
+title: "Analysis code and derived outputs for: From user signals to subsequent content supply: Explicit negative feedback and exposure diversity in short-video recommendation"
+type: software
+authors:
+  - family-names: Zi
+    given-names: Qiru
+    affiliation: "School of Media and Communications, Mianyang Teacher's College, Mianyang, Sichuan, China"
+  - family-names: Liu
+    given-names: Huwen
+    affiliation: "School of Philosophy, Zhejiang University, Hangzhou, China"
+  - family-names: Yang
+    given-names: Yi
+    affiliation: "School of Media and Communications, Sichuan Conservatory of Music, Chengdu, Sichuan, China"
+  - family-names: Jiang
+    given-names: Pan
+    affiliation: "School of Economics and Management, Southwest University of Science and Technology, Mianyang, Sichuan, China"
+  - family-names: Deng
+    given-names: Yongtao
+    affiliation: "School of Computer Science and Technology, Chongqing University of Posts and Telecommunications, Chongqing, China"
+    email: "d240201009@stu.cqupt.edu.cn"
+license: MIT
+url: "https://github.com/Yongt-D/kuairand-negative-feedback-diversity"
+version: "1.0.0"
+date-released: "2026-11-27"
+keywords:
+  - recommender systems
+  - explicit negative feedback
+  - exposure diversity
+  - KuaiRand-1K
+  - short-video recommendation
+  - algorithmic auditing

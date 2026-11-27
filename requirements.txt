@@ -1,0 +1,8 @@
+# Verified Python 3.10.20 dependencies for analysis, verification, and figure generation
+numpy==1.26.4
+polars==1.41.0
+scipy==1.13.1
+matplotlib==3.9.4
+# Optional packages used only to export 300-dpi LZW TIFF figures from compiled PDFs
+PyMuPDF>=1.24.0
+Pillow>=10.0.0

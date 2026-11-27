@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Raw third-party datasets and large local caches (not redistributed)
+data/raw/
+data/processed/
+
+# Generated local figure outputs and LaTeX build intermediates
+figures/pdf/
+figures/tiff/
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

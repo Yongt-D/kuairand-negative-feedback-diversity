@@ -1,0 +1,132 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usetikzlibrary{arrows.meta,decorations.pathreplacing}
+\definecolor{navy}{HTML}{17324D}
+\definecolor{blue}{HTML}{457B9D}
+\definecolor{teal}{HTML}{1F7A70}
+\definecolor{coral}{HTML}{D95D39}
+\definecolor{amber}{HTML}{D4A017}
+\definecolor{ink}{HTML}{243B53}
+\definecolor{muted}{HTML}{526C82}
+\definecolor{line}{HTML}{CFDCE8}
+\definecolor{softblue}{HTML}{EAF4FA}
+\definecolor{softteal}{HTML}{E6F5F2}
+\definecolor{softcoral}{HTML}{FDECE7}
+\definecolor{softamber}{HTML}{FFF6DB}
+\tikzset{
+  panelbox/.style={rounded corners=4pt,draw=line,fill=white,line width=.65pt},
+  paneltag/.style={rounded corners=2pt,fill=navy,text=white,font=\bfseries\fontsize{8}{9}\selectfont,
+                  minimum width=5.5mm,minimum height=5.5mm,inner sep=1pt},
+  nodebox/.style={rounded corners=3pt,draw=blue!75,fill=softblue,line width=.65pt,
+                  minimum height=10.2mm,text width=26.5mm,align=center,font=\fontsize{7.1}{8.3}\selectfont,inner sep=2pt},
+  causal/.style={-{Stealth[length=2.1mm,width=1.35mm]},draw=navy,line width=.8pt},
+  latent/.style={-{Stealth[length=2.1mm,width=1.35mm]},draw=coral,line width=.8pt,dashed},
+  small/.style={font=\fontsize{6.4}{7.3}\selectfont,text=muted,align=center},
+}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \path[use as bounding box] (0,0) rectangle (17.4,11.95);
+
+  % Panel A: compact batch timeline
+  \draw[panelbox] (0.15,7.92) rectangle (17.25,11.75);
+  \node[paneltag] at (0.55,11.35) {A};
+  \node[anchor=west,font=\bfseries\fontsize{9}{10}\selectfont,text=navy] at (0.93,11.35)
+    {Batch timeline};
+  \node[anchor=east,font=\fontsize{6.4}{7.3}\selectfont,text=muted] at (16.95,11.35)
+    {Index batch excluded from outcomes; post-period starts at next distinct timestamp};
+
+  \node[anchor=west,font=\bfseries\fontsize{7.2}{8.2}\selectfont,text=ink] at (0.70,10.58) {Historical control (same user, $\leq$ 24 h, same tab)};
+  \draw[rounded corners=2pt,fill=softteal,draw=teal!70,line width=.6pt] (0.70,9.38) rectangle (4.25,10.18);
+  \node[text width=2.25cm,align=center,font=\fontsize{6.6}{7.4}\selectfont,text=ink] at (1.95,9.78) {feedback-free\\history};
+  \fill[teal!22] (3.32,9.38) rectangle (4.25,10.18);
+  \draw[teal,line width=.7pt] (3.32,9.38)--(3.32,10.18);
+  \node[font=\bfseries\fontsize{6.5}{7.3}\selectfont,text=navy] at (3.79,9.78) {pre 5};
+  \draw[decorate,decoration={brace,mirror,amplitude=3pt},teal] (0.70,9.22)--node[below=3pt,small]{20-batch washout} (4.25,9.22);
+  \draw[rounded corners=2pt,fill=softcoral,draw=coral,line width=.7pt] (4.48,9.38) rectangle (5.42,10.18);
+  \node[font=\bfseries\fontsize{6.1}{7}\selectfont,text=coral,align=center] at (4.95,9.78) {control\\index};
+  \draw[-{Stealth[length=1.6mm]},draw=navy,line width=.65pt] (5.50,9.78)--(5.77,9.78);
+  \draw[rounded corners=2pt,fill=softamber,draw=amber!85!black,line width=.65pt] (5.87,9.38) rectangle (7.00,10.18);
+  \node[font=\bfseries\fontsize{6.5}{7.3}\selectfont,text=ink] at (6.44,9.78) {post 5};
+
+  \draw[-{Stealth[length=2mm]},draw=muted,line width=.75pt] (7.18,9.78)--(9.22,9.78);
+  \node[fill=white,inner sep=1.5pt,font=\fontsize{6.2}{7.0}\selectfont,text=muted,align=center] at (8.20,9.78)
+    {calendar gap\\no overlap};
+
+  \node[anchor=west,font=\bfseries\fontsize{7.2}{8.2}\selectfont,text=ink] at (9.42,10.58) {First isolated explicit negative-feedback event};
+  \draw[rounded corners=2pt,fill=softteal,draw=teal!70,line width=.6pt] (9.42,9.38) rectangle (12.97,10.18);
+  \node[text width=2.25cm,align=center,font=\fontsize{6.6}{7.4}\selectfont,text=ink] at (10.67,9.78) {feedback-free\\history};
+  \fill[teal!22] (12.04,9.38) rectangle (12.97,10.18);
+  \draw[teal,line width=.7pt] (12.04,9.38)--(12.04,10.18);
+  \node[font=\bfseries\fontsize{6.5}{7.3}\selectfont,text=navy] at (12.51,9.78) {pre 5};
+  \draw[decorate,decoration={brace,mirror,amplitude=3pt},teal] (9.42,9.22)--node[below=3pt,small]{20-batch washout} (12.97,9.22);
+  \draw[rounded corners=2pt,fill=coral,draw=coral!75!black,line width=.7pt] (13.18,9.38) rectangle (14.28,10.18);
+  \node[text width=.95cm,font=\bfseries\fontsize{5.8}{6.6}\selectfont,text=white,align=center,inner sep=0pt] at (13.73,9.78) {feedback\\index};
+  \draw[-{Stealth[length=1.6mm]},draw=navy,line width=.65pt] (14.37,9.78)--(14.64,9.78);
+  \draw[rounded corners=2pt,fill=softamber,draw=amber!85!black,line width=.65pt] (14.74,9.38) rectangle (15.88,10.18);
+  \node[font=\bfseries\fontsize{6.5}{7.3}\selectfont,text=ink] at (15.31,9.78) {post 5};
+
+  \node[font=\fontsize{6.2}{7.1}\selectfont,text=muted] at (4.95,8.35) {excluded};
+  \node[font=\fontsize{6.2}{7.1}\selectfont,text=muted] at (13.73,8.35) {excluded};
+  \draw[line,line width=.5pt,dotted] (4.95,9.30)--(4.95,8.55);
+  \draw[line,line width=.5pt,dotted] (13.73,9.30)--(13.73,8.55);
+
+  % Panel B: identification boundary
+  \draw[panelbox] (0.15,0.18) rectangle (10.67,7.68);
+  \node[paneltag] at (0.55,7.28) {B};
+  \node[anchor=west,font=\bfseries\fontsize{9}{10}\selectfont,text=navy] at (0.93,7.28)
+    {Identification boundary};
+
+  \node[nodebox,fill=softteal,draw=teal] (history) at (2.15,5.92) {Observed prehistory\\and calendar context};
+  \node[nodebox] (index) at (5.30,5.92) {Index-batch\\content supply};
+  \node[nodebox,fill=softcoral,draw=coral] (feedback) at (8.45,5.92) {Explicit negative-\\feedback action};
+  \node[nodebox,fill=softamber,draw=amber!85!black] (latent) at (2.15,3.20) {Latent user state\\intent, fatigue, context};
+  \node[nodebox,fill=softteal,draw=teal] (supply) at (5.30,3.20) {Subsequent\\content supply};
+  \node[nodebox,fill=blue,draw=navy,text=white] (behavior) at (8.45,3.20) {Subsequent user\\behavior / feedback};
+
+  \draw[causal] (history)--(index);
+  \draw[causal] (index)--(feedback);
+  \draw[causal] (history.south) to[out=-62,in=150] (supply.north west);
+  \draw[causal,draw=coral] (feedback.south) to[out=-118,in=30] (supply.north east);
+  \draw[causal] (supply)--(behavior);
+  \draw[causal,draw=blue] (feedback)--(behavior);
+
+  % Dashed unmeasured paths routed cleanly without grazing any box
+  \draw[latent] (latent)--(history);
+  \draw[latent] (latent.north east)--(index.south west);
+  \draw[latent] ([yshift=1.5mm]latent.east) .. controls (4.10,4.55) and (6.40,4.72) .. (feedback.south west);
+  \draw[latent] (latent)--(supply);
+
+  % Two-item clean legend
+  \draw[causal] (0.75,2.10)--(1.45,2.10);
+  \node[anchor=west,font=\fontsize{6.2}{7.1}\selectfont,text=ink] at (1.55,2.10) {observed sequence / supply paths};
+  \draw[latent] (5.55,2.10)--(6.25,2.10);
+  \node[anchor=west,font=\fontsize{6.2}{7.1}\selectfont,text=coral] at (6.35,2.10) {unmeasured time-varying paths};
+
+  \draw[rounded corners=3pt,fill=navy,draw=navy] (0.65,0.56) rectangle (10.17,1.52);
+  \node[text=white,text width=9.0cm,align=center,font=\fontsize{6.8}{7.9}\selectfont] at (5.41,1.04)
+    {\textbf{Target:} event-conditioned association under matched observed context.\\[-1pt]
+     Causal feedback processing and user perception are not identified.};
+
+  % Panel C: condensed, exact sample funnel
+  \draw[panelbox] (10.95,0.18) rectangle (17.25,7.68);
+  \node[paneltag] at (11.35,7.28) {C};
+  \node[anchor=west,font=\bfseries\fontsize{9}{10}\selectfont,text=navy] at (11.73,7.28)
+    {Sample funnel};
+  \path[fill=blue!15,draw=blue!55,line width=.55pt] (11.40,6.50)--(16.80,6.50)--(16.50,5.73)--(11.70,5.73)--cycle;
+  \node[font=\fontsize{6.5}{7.3}\selectfont,text=ink] at (14.10,6.12) {Complete log users: \textbf{1,000} (100\%)};
+  \path[fill=blue!20,draw=blue!60,line width=.55pt] (11.70,5.64)--(16.50,5.64)--(16.25,4.87)--(11.95,4.87)--cycle;
+  \node[font=\fontsize{6.5}{7.3}\selectfont,text=ink] at (14.10,5.26) {Any feedback: \textbf{220} (22.0\%)};
+  \path[fill=teal!18,draw=teal!65,line width=.55pt] (11.95,4.78)--(16.25,4.78)--(16.03,4.01)--(12.17,4.01)--cycle;
+  \node[font=\fontsize{6.4}{7.3}\selectfont,text=ink] at (14.10,4.40) {Isolated event: \textbf{213} (21.3\%)};
+  \path[fill=teal!24,draw=teal!70,line width=.55pt] (12.17,3.92)--(16.03,3.92)--(15.81,3.15)--(12.39,3.15)--cycle;
+  \node[font=\fontsize{6.4}{7.3}\selectfont,text=ink] at (14.10,3.54) {Valid event/control: \textbf{209} (20.9\%)};
+  \path[fill=amber!28,draw=amber!85!black,line width=.55pt] (12.39,3.06)--(15.81,3.06)--(15.59,2.29)--(12.61,2.29)--cycle;
+  \node[font=\fontsize{6.4}{7.3}\selectfont,text=ink] at (14.10,2.68) {Within 24 hours: \textbf{184} (18.4\%)};
+  \path[fill=coral!20,draw=coral!75,line width=.55pt] (12.61,2.20)--(15.59,2.20)--(15.38,1.43)--(12.82,1.43)--cycle;
+  \node[font=\fontsize{6.4}{7.3}\selectfont,text=ink] at (14.10,1.82) {Same tab: \textbf{169} (16.9\%)};
+  \draw[rounded corners=3pt,fill=teal,draw=teal] (12.05,0.56) rectangle (16.15,1.26);
+  \node[font=\bfseries\fontsize{6.3}{7.2}\selectfont,text=white] at (14.10,0.91) {FINAL FOCAL SAMPLE ($n=169$)};
+\end{tikzpicture}
+\end{document}

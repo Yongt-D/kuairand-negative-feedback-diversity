@@ -1,0 +1,44 @@
+{
+  "source": "F:\\jp\\chuanmei\\data\\raw\\kuairand_video_categories.csv",
+  "output": "F:\\jp\\chuanmei\\data\\processed\\kuairand_1k_predicted_categories.parquet",
+  "basic_video_rows": 4371868,
+  "matched_category_rows": 4371868,
+  "unique_predicted_categories": 38,
+  "video_coverage_by_probability_threshold": {
+    "0.00": {
+      "valid_videos": 4301115,
+      "coverage": 0.9838163000346762
+    },
+    "0.50": {
+      "valid_videos": 4275450,
+      "coverage": 0.9779458117216714
+    },
+    "0.70": {
+      "valid_videos": 4223635,
+      "coverage": 0.9660938985349055
+    },
+    "0.90": {
+      "valid_videos": 3744658,
+      "coverage": 0.8565350097486932
+    }
+  },
+  "deduplicated_exposure_coverage_by_probability_threshold": {
+    "0.00": {
+      "valid_exposures": 11547415,
+      "coverage": 0.9901874042604568
+    },
+    "0.50": {
+      "valid_exposures": 11490547,
+      "coverage": 0.9853109901621081
+    },
+    "0.70": {
+      "valid_exposures": 11400224,
+      "coverage": 0.9775658197568687
+    },
+    "0.90": {
+      "valid_exposures": 9862900,
+      "coverage": 0.8457407436625825
+    }
+  },
+  "note": "Categories are model predictions. Threshold coverage is reported before event selection."
+}

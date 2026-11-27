@@ -1,0 +1,146 @@
+{
+  "dataset": "KuaiRand-1K complete sequential logs",
+  "analysis_start_date": 20220422,
+  "prehistory_isolation_records": 20,
+  "data_integrity": {
+    "raw_file_rows": [
+      {
+        "source_file": "log_random_4_22_to_5_08_1k.csv",
+        "len": 43028
+      },
+      {
+        "source_file": "log_standard_4_08_to_4_21_1k.csv",
+        "len": 5055984
+      },
+      {
+        "source_file": "log_standard_4_22_to_5_08_1k.csv",
+        "len": 6657061
+      }
+    ],
+    "raw_combined_rows": 11756073,
+    "exact_duplicate_rows_removed": 94225,
+    "file_rows_after_exact_deduplication": [
+      {
+        "source_file": "log_random_4_22_to_5_08_1k.csv",
+        "len": 43027
+      },
+      {
+        "source_file": "log_standard_4_08_to_4_21_1k.csv",
+        "len": 5021422
+      },
+      {
+        "source_file": "log_standard_4_22_to_5_08_1k.csv",
+        "len": 6597399
+      }
+    ],
+    "deduplicated_combined_rows": 11661848,
+    "tied_user_timestamp_groups_after_deduplication": 1873283,
+    "rows_in_tied_timestamp_groups": 11502914,
+    "maximum_timestamp_multiplicity": 23,
+    "cross_source_tied_timestamp_groups": 41526,
+    "nonidentical_user_time_video_key_groups": 6995
+  },
+  "users": 1000,
+  "videos": 4371868,
+  "analysis_period_rows": 6640426,
+  "analysis_period_random_share": 0.006479554173181058,
+  "analysis_period_hate_events": 2150,
+  "eligible_continuation_by_status": {
+    "untreated": {
+      "eligible_index_records": 6608155,
+      "at_least_1_future_records": 6607160,
+      "prob_at_least_1": 0.9998494284713358,
+      "at_least_5_future_records": 6603182,
+      "prob_at_least_5": 0.999247445013018,
+      "at_least_10_future_records": 6598207,
+      "prob_at_least_10": 0.998494587369697,
+      "at_least_20_future_records": 6588257,
+      "prob_at_least_20": 0.996988872083055
+    },
+    "explicit_negative_feedback": {
+      "eligible_index_records": 1315,
+      "at_least_1_future_records": 1315,
+      "prob_at_least_1": 1.0,
+      "at_least_5_future_records": 1314,
+      "prob_at_least_5": 0.9992395437262357,
+      "at_least_10_future_records": 1314,
+      "prob_at_least_10": 0.9992395437262357,
+      "at_least_20_future_records": 1311,
+      "prob_at_least_20": 0.996958174904943
+    }
+  },
+  "isolated_explicit_feedback": {
+    "events": 1315,
+    "users": 220,
+    "users_with_multiple_events": 134,
+    "maximum_events_per_user": 75,
+    "one_first_event_per_user": 220,
+    "index_random_events": 30,
+    "index_events_with_tied_timestamp": 1306,
+    "events_with_any_tied_record_next_10": 1315,
+    "events_with_any_tied_record_next_20": 1315,
+    "at_least_10_future_records": 1314,
+    "at_least_20_future_records": 1311,
+    "any_repeat_hate_next_10": 258,
+    "any_repeat_hate_next_20": 339
+  },
+  "elapsed_time_after_isolated_feedback": {
+    "to_1_record_minutes": {
+      "n": 1315,
+      "median": 0.0,
+      "q25": 0.0,
+      "q75": 0.0
+    },
+    "to_5_record_minutes": {
+      "n": 1314,
+      "median": 1.0392916666666667,
+      "q25": 0.14374583333333332,
+      "q75": 3.0204
+    },
+    "to_10_record_minutes": {
+      "n": 1314,
+      "median": 2.9268333333333336,
+      "q25": 1.1958041666666666,
+      "q75": 6.654283333333333
+    },
+    "to_20_record_minutes": {
+      "n": 1311,
+      "median": 7.507833333333333,
+      "q25": 3.2477583333333335,
+      "q75": 20.376041666666666
+    }
+  },
+  "records_in_clock_windows_after_isolated_feedback": {
+    "30m": {
+      "n": 1315,
+      "median": 51.0,
+      "q25": 23.0,
+      "q75": 97.0
+    },
+    "2h": {
+      "n": 1315,
+      "median": 110.0,
+      "q25": 48.0,
+      "q75": 208.5
+    },
+    "12h": {
+      "n": 1315,
+      "median": 318.0,
+      "q25": 155.0,
+      "q75": 603.0
+    },
+    "24h": {
+      "n": 1315,
+      "median": 623.0,
+      "q25": 326.5,
+      "q75": 1044.5
+    }
+  },
+  "notes": [
+    "Standard and randomized-intervention files were interleaved by user and timestamp.",
+    "Fully duplicated original CSV rows were removed before constructing sequences.",
+    "Within-source row order is retained; all remaining millisecond timestamp ties are audited.",
+    "Events are restricted to the intervention-period dates; the preceding standard-log period supplies prehistory.",
+    "This is a feasibility and validity audit, not an effect estimate."
+  ]
+}

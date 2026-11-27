@@ -1,0 +1,57 @@
+{
+  "status": "complete",
+  "threshold": 0.5,
+  "candidate_rows": 88421,
+  "eligible_users": 209,
+  "columns": 192,
+  "exclusion": {
+    "no_event": 787,
+    "future": 1,
+    "invalid_tag": 2,
+    "no_control": 1
+  },
+  "data_integrity": {
+    "raw_file_rows": [
+      {
+        "source_file": "log_random_4_22_to_5_08_1k.csv",
+        "len": 43028
+      },
+      {
+        "source_file": "log_standard_4_08_to_4_21_1k.csv",
+        "len": 5055984
+      },
+      {
+        "source_file": "log_standard_4_22_to_5_08_1k.csv",
+        "len": 6657061
+      }
+    ],
+    "raw_combined_rows": 11756073,
+    "exact_duplicate_rows_removed": 94225,
+    "file_rows_after_exact_deduplication": [
+      {
+        "source_file": "log_random_4_22_to_5_08_1k.csv",
+        "len": 43027
+      },
+      {
+        "source_file": "log_standard_4_08_to_4_21_1k.csv",
+        "len": 5021422
+      },
+      {
+        "source_file": "log_standard_4_22_to_5_08_1k.csv",
+        "len": 6597399
+      }
+    ],
+    "deduplicated_combined_rows": 11661848,
+    "tied_user_timestamp_groups_after_deduplication": 1873283,
+    "rows_in_tied_timestamp_groups": 11502914,
+    "maximum_timestamp_multiplicity": 23,
+    "cross_source_tied_timestamp_groups": 41526,
+    "nonidentical_user_time_video_key_groups": 6995,
+    "standard_only_reanalysis": {
+      "combined_rows_before_filter": 11661848,
+      "randomized_rows_removed": 43027,
+      "standard_rows_retained": 11618821
+    }
+  },
+  "output": "F:\\jp\\chuanmei\\data\\processed\\kuairand_1k_round3_standard_only_candidates_p50.parquet"
+}

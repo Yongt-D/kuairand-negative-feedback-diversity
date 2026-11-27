@@ -1,0 +1,32 @@
+{
+  "status": "pass",
+  "passed": 25,
+  "total": 25,
+  "checks": {
+    "analysis_complete": true,
+    "flow_1000_to_169": true,
+    "flow_feedback_counts": true,
+    "random_rows_removed": true,
+    "standard_only_reanalysis_169": true,
+    "standard_only_negative": true,
+    "same_users_focal_nearest": true,
+    "control_change_decomposed": true,
+    "kernel_negative": true,
+    "nearest_adjusted_null": true,
+    "thresholds_negative": true,
+    "unknown_rule_negative": true,
+    "fixed20_category_entropy_positive": true,
+    "fixed20_category_richness_positive": true,
+    "fixed20_creator_richness_unclear": true,
+    "rarefied_category_unclear": true,
+    "candidate_distribution": true,
+    "subsampling_four_seeds": true,
+    "yi_yang_third_author_main": true,
+    "no_separate_supplementary_file": true,
+    "single_bib_file": true,
+    "yongtao_deng_fifth_author": true,
+    "yongtao_deng_corresponding": true,
+    "main_pdf_exists": true,
+    "ranked_funding_ids": true
+  }
+}

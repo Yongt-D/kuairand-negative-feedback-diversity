@@ -1,0 +1,85 @@
+{
+  "status": "complete",
+  "results": [
+    {
+      "outcome": "Tag entropy",
+      "sample": "all histories",
+      "n": 169,
+      "estimate": 0.0232624208660993,
+      "paired_t_ci_low": -0.03633457582167042,
+      "paired_t_ci_high": 0.08285941755386901,
+      "fixed_pair_bootstrap_ci_low": -0.03536577397714973,
+      "fixed_pair_bootstrap_ci_high": 0.08090740871031485
+    },
+    {
+      "outcome": "Tag entropy",
+      "sample": "no repeat feedback",
+      "n": 141,
+      "estimate": 0.008736076226615078,
+      "paired_t_ci_low": -0.058034918441228496,
+      "paired_t_ci_high": 0.07550707089445866,
+      "fixed_pair_bootstrap_ci_low": -0.05828915934976396,
+      "fixed_pair_bootstrap_ci_high": 0.07404874597301586
+    },
+    {
+      "outcome": "Unique tags",
+      "sample": "all histories",
+      "n": 169,
+      "estimate": 0.1301775147928994,
+      "paired_t_ci_low": -0.4615976163755273,
+      "paired_t_ci_high": 0.7219526459613261,
+      "fixed_pair_bootstrap_ci_low": -0.45576923076923065,
+      "fixed_pair_bootstrap_ci_high": 0.7159763313609467
+    },
+    {
+      "outcome": "Unique tags",
+      "sample": "no repeat feedback",
+      "n": 141,
+      "estimate": -0.06382978723404255,
+      "paired_t_ci_low": -0.7405026714603854,
+      "paired_t_ci_high": 0.6128430969923003,
+      "fixed_pair_bootstrap_ci_low": -0.7446808510638298,
+      "fixed_pair_bootstrap_ci_high": 0.6028368794326241
+    },
+    {
+      "outcome": "Unique authors",
+      "sample": "all histories",
+      "n": 169,
+      "estimate": -0.9230769230769231,
+      "paired_t_ci_low": -2.3909360977277885,
+      "paired_t_ci_high": 0.5447822515739422,
+      "fixed_pair_bootstrap_ci_low": -2.3727810650887573,
+      "fixed_pair_bootstrap_ci_high": 0.514792899408284
+    },
+    {
+      "outcome": "Unique authors",
+      "sample": "no repeat feedback",
+      "n": 141,
+      "estimate": -1.2907801418439717,
+      "paired_t_ci_low": -2.9591503392628367,
+      "paired_t_ci_high": 0.3775900555748932,
+      "fixed_pair_bootstrap_ci_low": -2.9574468085106385,
+      "fixed_pair_bootstrap_ci_high": 0.3475177304964539
+    },
+    {
+      "outcome": "Author concentration (HHI)",
+      "sample": "all histories",
+      "n": 169,
+      "estimate": 0.0023111592236144205,
+      "paired_t_ci_low": -0.0010502956967341072,
+      "paired_t_ci_high": 0.005672614143962949,
+      "fixed_pair_bootstrap_ci_low": -0.0007784399487122529,
+      "fixed_pair_bootstrap_ci_high": 0.005883425455910401
+    },
+    {
+      "outcome": "Author concentration (HHI)",
+      "sample": "no repeat feedback",
+      "n": 141,
+      "estimate": 0.0029259049233162195,
+      "paired_t_ci_low": -0.0010402514076588302,
+      "paired_t_ci_high": 0.006892061254291269,
+      "fixed_pair_bootstrap_ci_low": -0.0007915467334757828,
+      "fixed_pair_bootstrap_ci_high": 0.007049076296205366
+    }
+  ]
+}

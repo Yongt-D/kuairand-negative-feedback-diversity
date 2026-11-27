@@ -1,0 +1,13 @@
+{
+  "figures": [
+    "figures/figure1_round2_calendar_matching.pdf",
+    "figures/figure2_round2_diagnostics.pdf"
+  ],
+  "tables": [
+    "tables/table_review_round2_key_specs.csv",
+    "tables/table_review_round2_outcomes.csv",
+    "tables/table_review_round2_event_time.csv",
+    "tables/table_review_round2_index_balance.csv",
+    "tables/table_review_round2_inference.csv"
+  ]
+}

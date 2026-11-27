@@ -1,0 +1,1284 @@
+{
+  "status": "complete",
+  "analysis_protocol": {
+    "calendar_calipers_hours": [
+      2,
+      6,
+      12,
+      24,
+      72
+    ],
+    "calendar_primary": "caliper_24h_exact_tab_index_balanced",
+    "pre_placebo": "record-weighted same-category share in batches -5:-1 minus batches -10:-6, differenced between feedback and control indices",
+    "record_weighted": "pool all valid-category records across five batches",
+    "equal_batch_weighted": "compute a valid-category same-category share within each batch, then average five batches equally",
+    "fixed_records": [
+      20,
+      30
+    ],
+    "truncation": "post-period ends immediately before the first repeat-feedback batch; undefined when repeat feedback occurs in batch +1"
+  },
+  "current_time_gap_distribution": {
+    "n": 209,
+    "mean": 31.53316789340776,
+    "minimum": 0.036394722222222224,
+    "q25": 3.2080080555555557,
+    "median": 14.141553055555555,
+    "q75": 31.060145,
+    "q90": 69.87187972222223,
+    "q95": 112.49174983333322,
+    "maximum": 483.34203694444443
+  },
+  "specifications": [
+    {
+      "name": "current_reconstructed",
+      "specification": {
+        "name": "current_reconstructed"
+      },
+      "users": 209,
+      "same_tab_pairs": 191,
+      "time_gap_hours": {
+        "n": 209,
+        "mean": 31.53316789340776,
+        "minimum": 0.036394722222222224,
+        "q25": 3.2080080555555557,
+        "median": 14.141553055555555,
+        "q75": 31.060145,
+        "q90": 69.87187972222223,
+        "q95": 112.49174983333322,
+        "maximum": 483.34203694444443
+      },
+      "primary_record_weighted": {
+        "n": 209,
+        "estimate": -0.016451203323425784,
+        "standard_error": 0.007050381442270276,
+        "ci95_low": -0.02984691967703594,
+        "ci95_high": -0.002575545297641985,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "no_repeat_record_weighted": {
+        "n": 175,
+        "estimate": -0.010317961715664596,
+        "standard_error": 0.007878295707799396,
+        "ci95_low": -0.025485254404025368,
+        "ci95_high": 0.004851653662625995,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "maximum_pre_absolute_smd": 0.09127476852729759,
+      "pre_absolute_smd": {
+        "pre_same_tag_share": 0.040305994625997925,
+        "pre_tag_entropy": 0.09127476852729759,
+        "pre_unique_tags_log": 0.08327054923106006,
+        "pre_unique_authors_log": 0.0014212382111691742,
+        "pre_click_rate": 0.030956932358106048,
+        "pre_like_rate": 0.017627668109126846,
+        "pre_long_view_rate": 0.03638804784620457,
+        "pre_watch_ratio": 0.031040077147716942,
+        "pre_records_per_batch": 0.015291449287870837
+      },
+      "maximum_index_absolute_smd": 0.12666529351948008,
+      "index_absolute_smd": {
+        "index_records": 0.028410035457427516,
+        "index_target_count": 0.12666529351948008,
+        "index_target_share": 0.02125106568568204,
+        "index_click_rate": 0.0109132289296815,
+        "index_like_rate": 0.1157699856840131,
+        "index_long_view_rate": 0.00921225398402796,
+        "index_watch_ratio": 0.017795629314118357
+      }
+    },
+    {
+      "name": "caliper_2h",
+      "specification": {
+        "name": "caliper_2h",
+        "caliper": 2
+      },
+      "users": 84,
+      "same_tab_pairs": 75,
+      "time_gap_hours": {
+        "n": 84,
+        "mean": 0.9797343882275135,
+        "minimum": 0.036394722222222224,
+        "q25": 0.5477863888888889,
+        "median": 0.9895411111111111,
+        "q75": 1.470953402777778,
+        "q90": 1.6639976944444443,
+        "q95": 1.7529038472222223,
+        "maximum": 1.973435
+      },
+      "primary_record_weighted": {
+        "n": 84,
+        "estimate": -0.04069435929568368,
+        "standard_error": 0.01421024458638366,
+        "ci95_low": -0.06877172352289652,
+        "ci95_high": -0.01445089517285631,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "no_repeat_record_weighted": {
+        "n": 68,
+        "estimate": -0.025481121308242323,
+        "standard_error": 0.014280503679849448,
+        "ci95_low": -0.05563436839587565,
+        "ci95_high": 0.0006231478457349558,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "maximum_pre_absolute_smd": 0.22245226386869457,
+      "pre_absolute_smd": {
+        "pre_same_tag_share": 0.11998696269714045,
+        "pre_tag_entropy": 0.04089809955064395,
+        "pre_unique_tags_log": 0.005012814716100407,
+        "pre_unique_authors_log": 0.22245226386869457,
+        "pre_click_rate": 0.07812487503215178,
+        "pre_like_rate": 0.00303058248773753,
+        "pre_long_view_rate": 0.05434534566553994,
+        "pre_watch_ratio": 0.0007670103311405818,
+        "pre_records_per_batch": 0.19855247998438263
+      },
+      "maximum_index_absolute_smd": 0.20502897006875243,
+      "index_absolute_smd": {
+        "index_records": 0.17644812653919542,
+        "index_target_count": 0.15608969271611564,
+        "index_target_share": 0.0494273672181744,
+        "index_click_rate": 0.15844026084280363,
+        "index_like_rate": 0.02873397340112608,
+        "index_long_view_rate": 0.20502897006875243,
+        "index_watch_ratio": 0.2040007639361768
+      }
+    },
+    {
+      "name": "caliper_6h",
+      "specification": {
+        "name": "caliper_6h",
+        "caliper": 6
+      },
+      "users": 121,
+      "same_tab_pairs": 106,
+      "time_gap_hours": {
+        "n": 121,
+        "mean": 2.2469380303030304,
+        "minimum": 0.036394722222222224,
+        "q25": 0.83819,
+        "median": 1.7517655555555556,
+        "q75": 3.5864458333333333,
+        "q90": 4.444143055555555,
+        "q95": 5.139252777777778,
+        "maximum": 5.918761666666667
+      },
+      "primary_record_weighted": {
+        "n": 121,
+        "estimate": -0.01891426424271774,
+        "standard_error": 0.011248395520391693,
+        "ci95_low": -0.0418655648746201,
+        "ci95_high": 0.002588520389713563,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "no_repeat_record_weighted": {
+        "n": 103,
+        "estimate": -0.0037286362311695245,
+        "standard_error": 0.011123818854533098,
+        "ci95_low": -0.025843598176127767,
+        "ci95_high": 0.017872170017449996,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "maximum_pre_absolute_smd": 0.1556431149098758,
+      "pre_absolute_smd": {
+        "pre_same_tag_share": 0.09153072086844839,
+        "pre_tag_entropy": 0.07250724119654144,
+        "pre_unique_tags_log": 0.04894601734172086,
+        "pre_unique_authors_log": 0.14485914347227788,
+        "pre_click_rate": 0.028239013934381076,
+        "pre_like_rate": 0.04956202882819524,
+        "pre_long_view_rate": 0.013686448801007297,
+        "pre_watch_ratio": 0.06254457109666765,
+        "pre_records_per_batch": 0.1556431149098758
+      },
+      "maximum_index_absolute_smd": 0.17348668973317086,
+      "index_absolute_smd": {
+        "index_records": 0.06081514359990708,
+        "index_target_count": 0.17348668973317086,
+        "index_target_share": 0.12425347750836499,
+        "index_click_rate": 0.0498495695642576,
+        "index_like_rate": 0.04645499720937665,
+        "index_long_view_rate": 0.07921311866090036,
+        "index_watch_ratio": 0.16773001491184097
+      }
+    },
+    {
+      "name": "caliper_12h",
+      "specification": {
+        "name": "caliper_12h",
+        "caliper": 12
+      },
+      "users": 149,
+      "same_tab_pairs": 129,
+      "time_gap_hours": {
+        "n": 149,
+        "mean": 4.374690980611485,
+        "minimum": 0.036394722222222224,
+        "q25": 1.1258775,
+        "median": 3.3747175,
+        "q75": 7.297355277777778,
+        "q90": 10.248738833333336,
+        "q95": 11.19625011111111,
+        "maximum": 11.974489722222222
+      },
+      "primary_record_weighted": {
+        "n": 149,
+        "estimate": -0.01635297948663322,
+        "standard_error": 0.008158821963203212,
+        "ci95_low": -0.032030759745092036,
+        "ci95_high": -0.0006346486907723486,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "no_repeat_record_weighted": {
+        "n": 127,
+        "estimate": -0.011369281867876288,
+        "standard_error": 0.008621189751153039,
+        "ci95_low": -0.028197412767250324,
+        "ci95_high": 0.0054488879552544445,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "maximum_pre_absolute_smd": 0.08049982961991312,
+      "pre_absolute_smd": {
+        "pre_same_tag_share": 0.05987070949819815,
+        "pre_tag_entropy": 0.0732545502869114,
+        "pre_unique_tags_log": 0.035699604042081015,
+        "pre_unique_authors_log": 0.07161620907027137,
+        "pre_click_rate": 0.016055751694370873,
+        "pre_like_rate": 0.07817277484391523,
+        "pre_long_view_rate": 0.022353823661528292,
+        "pre_watch_ratio": 0.07836777923759014,
+        "pre_records_per_batch": 0.08049982961991312
+      },
+      "maximum_index_absolute_smd": 0.09762369246048236,
+      "index_absolute_smd": {
+        "index_records": 0.08085041001769006,
+        "index_target_count": 0.08920106587442708,
+        "index_target_share": 0.00577063243375068,
+        "index_click_rate": 0.04576673523462247,
+        "index_like_rate": 0.09762369246048236,
+        "index_long_view_rate": 0.005886688705889874,
+        "index_watch_ratio": 0.0305910234139073
+      }
+    },
+    {
+      "name": "caliper_24h",
+      "specification": {
+        "name": "caliper_24h",
+        "caliper": 24
+      },
+      "users": 184,
+      "same_tab_pairs": 162,
+      "time_gap_hours": {
+        "n": 184,
+        "mean": 9.695901805555556,
+        "minimum": 0.036394722222222224,
+        "q25": 1.9781584027777779,
+        "median": 8.345678611111111,
+        "q75": 16.741194375,
+        "q90": 21.36050447222222,
+        "q95": 23.32001609722222,
+        "maximum": 23.997509166666667
+      },
+      "primary_record_weighted": {
+        "n": 184,
+        "estimate": -0.011444441019273216,
+        "standard_error": 0.007587483751342658,
+        "ci95_low": -0.025943658129404013,
+        "ci95_high": 0.0035783383748998654,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "no_repeat_record_weighted": {
+        "n": 155,
+        "estimate": -0.007636466429311417,
+        "standard_error": 0.008264670265805137,
+        "ci95_low": -0.023520593534659975,
+        "ci95_high": 0.009208342542434788,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "maximum_pre_absolute_smd": 0.0883093236666838,
+      "pre_absolute_smd": {
+        "pre_same_tag_share": 0.018589401731784586,
+        "pre_tag_entropy": 0.02865441048600014,
+        "pre_unique_tags_log": 0.015794360163371914,
+        "pre_unique_authors_log": 0.0883093236666838,
+        "pre_click_rate": 0.024524159723804322,
+        "pre_like_rate": 0.04316862211698315,
+        "pre_long_view_rate": 0.002982154447023526,
+        "pre_watch_ratio": 0.02772255411746024,
+        "pre_records_per_batch": 0.06422826157332047
+      },
+      "maximum_index_absolute_smd": 0.14315886657239593,
+      "index_absolute_smd": {
+        "index_records": 0.007156244783833133,
+        "index_target_count": 0.10108133344359181,
+        "index_target_share": 0.02877595484065886,
+        "index_click_rate": 0.12744751487852188,
+        "index_like_rate": 0.14315886657239593,
+        "index_long_view_rate": 0.10873184625720567,
+        "index_watch_ratio": 0.048140964812514626
+      }
+    },
+    {
+      "name": "caliper_72h",
+      "specification": {
+        "name": "caliper_72h",
+        "caliper": 72
+      },
+      "users": 206,
+      "same_tab_pairs": 183,
+      "time_gap_hours": {
+        "n": 206,
+        "mean": 19.19655189185545,
+        "minimum": 0.036394722222222224,
+        "q25": 2.9506335416666665,
+        "median": 13.212255694444444,
+        "q75": 25.387878541666666,
+        "q90": 49.81193944444445,
+        "q95": 64.68649916666666,
+        "maximum": 70.59597666666667
+      },
+      "primary_record_weighted": {
+        "n": 206,
+        "estimate": -0.016586083186607675,
+        "standard_error": 0.007077051911546695,
+        "ci95_low": -0.030128644959035847,
+        "ci95_high": -0.002266215918872139,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "no_repeat_record_weighted": {
+        "n": 172,
+        "estimate": -0.012074333809359272,
+        "standard_error": 0.007990249542346046,
+        "ci95_low": -0.027251476870757397,
+        "ci95_high": 0.003851888868030774,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "maximum_pre_absolute_smd": 0.0670261460001514,
+      "pre_absolute_smd": {
+        "pre_same_tag_share": 0.04018127111243209,
+        "pre_tag_entropy": 0.0670261460001514,
+        "pre_unique_tags_log": 0.06229683215391129,
+        "pre_unique_authors_log": 0.02660654020134133,
+        "pre_click_rate": 0.037801162864565946,
+        "pre_like_rate": 0.02549077744665921,
+        "pre_long_view_rate": 0.039171408202620835,
+        "pre_watch_ratio": 0.008709970888727762,
+        "pre_records_per_batch": 0.038539580117472605
+      },
+      "maximum_index_absolute_smd": 0.11534000838977418,
+      "index_absolute_smd": {
+        "index_records": 0.04477393317261251,
+        "index_target_count": 0.07557733014194784,
+        "index_target_share": 0.03254490252020771,
+        "index_click_rate": 0.04422287698549188,
+        "index_like_rate": 0.11534000838977418,
+        "index_long_view_rate": 0.03492063321222303,
+        "index_watch_ratio": 0.007993111344020578
+      }
+    },
+    {
+      "name": "caliper_24h_exact_tab",
+      "specification": {
+        "name": "caliper_24h_exact_tab",
+        "caliper": 24,
+        "exact_tab": true
+      },
+      "users": 169,
+      "same_tab_pairs": 169,
+      "time_gap_hours": {
+        "n": 169,
+        "mean": 9.223384217619987,
+        "minimum": 0.036394722222222224,
+        "q25": 1.5506861111111112,
+        "median": 7.423611666666667,
+        "q75": 15.752521111111111,
+        "q90": 20.61466605555556,
+        "q95": 22.710691888888885,
+        "maximum": 23.997509166666667
+      },
+      "primary_record_weighted": {
+        "n": 169,
+        "estimate": -0.01586641299168085,
+        "standard_error": 0.00820139773649681,
+        "ci95_low": -0.031958871990613875,
+        "ci95_high": 0.00028971657100855595,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "no_repeat_record_weighted": {
+        "n": 141,
+        "estimate": -0.01212826628538817,
+        "standard_error": 0.009033416446641166,
+        "ci95_low": -0.02980455392206579,
+        "ci95_high": 0.005702196732560567,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "maximum_pre_absolute_smd": 0.06853045175030574,
+      "pre_absolute_smd": {
+        "pre_same_tag_share": 0.036765670767311534,
+        "pre_tag_entropy": 0.06853045175030574,
+        "pre_unique_tags_log": 0.046654509088133726,
+        "pre_unique_authors_log": 0.04855323053870251,
+        "pre_click_rate": 0.022441122445884105,
+        "pre_like_rate": 0.05577565497738884,
+        "pre_long_view_rate": 0.020784463899646465,
+        "pre_watch_ratio": 0.06225123285284534,
+        "pre_records_per_batch": 0.03604347226008029
+      },
+      "maximum_index_absolute_smd": 0.1654979106684776,
+      "index_absolute_smd": {
+        "index_records": 0.07634226928002909,
+        "index_target_count": 0.1151189262782163,
+        "index_target_share": 0.044272734929975695,
+        "index_click_rate": 0.023680208878396874,
+        "index_like_rate": 0.1654979106684776,
+        "index_long_view_rate": 0.0314496770352003,
+        "index_watch_ratio": 0.02613532308552173
+      }
+    },
+    {
+      "name": "caliper_24h_exact_tab_timeblock6",
+      "specification": {
+        "name": "caliper_24h_exact_tab_timeblock6",
+        "caliper": 24,
+        "exact_tab": true,
+        "timeblock": true
+      },
+      "users": 128,
+      "same_tab_pairs": 128,
+      "time_gap_hours": {
+        "n": 128,
+        "mean": 9.891580894097222,
+        "minimum": 0.036394722222222224,
+        "q25": 0.9150907638888889,
+        "median": 2.7868983333333333,
+        "q75": 21.34284034722222,
+        "q90": 23.47652888888889,
+        "q95": 23.73474977777778,
+        "maximum": 23.997509166666667
+      },
+      "primary_record_weighted": {
+        "n": 128,
+        "estimate": -0.024967507276235482,
+        "standard_error": 0.01019128943126623,
+        "ci95_low": -0.04518780005032015,
+        "ci95_high": -0.005640842166695059,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "no_repeat_record_weighted": {
+        "n": 107,
+        "estimate": -0.01951110817680952,
+        "standard_error": 0.011046947018598444,
+        "ci95_low": -0.0421155450039745,
+        "ci95_high": 0.0014690692464114073,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "maximum_pre_absolute_smd": 0.1432807903255306,
+      "pre_absolute_smd": {
+        "pre_same_tag_share": 0.043955074289498484,
+        "pre_tag_entropy": 0.030792412946903252,
+        "pre_unique_tags_log": 0.017622570751701035,
+        "pre_unique_authors_log": 0.1432807903255306,
+        "pre_click_rate": 0.01760125470551019,
+        "pre_like_rate": 0.019086883149553688,
+        "pre_long_view_rate": 0.03240215456812097,
+        "pre_watch_ratio": 0.11442818846430394,
+        "pre_records_per_batch": 0.11819215608374772
+      },
+      "maximum_index_absolute_smd": 0.16590770338237207,
+      "index_absolute_smd": {
+        "index_records": 0.0824778735699732,
+        "index_target_count": 0.16590770338237207,
+        "index_target_share": 0.039250476506899425,
+        "index_click_rate": 0.10356525125138179,
+        "index_like_rate": 0.02336349184078967,
+        "index_long_view_rate": 0.08798071654263447,
+        "index_watch_ratio": 0.07972649097148876
+      }
+    },
+    {
+      "name": "caliper_72h_exact_tab_weekday",
+      "specification": {
+        "name": "caliper_72h_exact_tab_weekday",
+        "caliper": 72,
+        "exact_tab": true,
+        "weekday": true
+      },
+      "users": 130,
+      "same_tab_pairs": 130,
+      "time_gap_hours": {
+        "n": 130,
+        "mean": 5.188731628205128,
+        "minimum": 0.036394722222222224,
+        "q25": 1.0260706944444444,
+        "median": 3.188832777777778,
+        "q75": 7.916219722222222,
+        "q90": 13.086040083333337,
+        "q95": 16.32864244444444,
+        "maximum": 20.515199166666665
+      },
+      "primary_record_weighted": {
+        "n": 130,
+        "estimate": -0.013260333268653869,
+        "standard_error": 0.009456255406231729,
+        "ci95_low": -0.03178142448980627,
+        "ci95_high": 0.005962741268114241,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "no_repeat_record_weighted": {
+        "n": 109,
+        "estimate": -0.008258806536611298,
+        "standard_error": 0.010229202022348366,
+        "ci95_low": -0.028280454659824514,
+        "ci95_high": 0.012192632011170188,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "maximum_pre_absolute_smd": 0.08050634844365256,
+      "pre_absolute_smd": {
+        "pre_same_tag_share": 0.03232103355498596,
+        "pre_tag_entropy": 0.04054104401864897,
+        "pre_unique_tags_log": 0.034729891402867925,
+        "pre_unique_authors_log": 0.03254433023210869,
+        "pre_click_rate": 0.027515289786752457,
+        "pre_like_rate": 0.0248952703258255,
+        "pre_long_view_rate": 0.021725184636340218,
+        "pre_watch_ratio": 0.08050634844365256,
+        "pre_records_per_batch": 0.0236435743279996
+      },
+      "maximum_index_absolute_smd": 0.14381974560646982,
+      "index_absolute_smd": {
+        "index_records": 0.14381974560646982,
+        "index_target_count": 0.11309851532871143,
+        "index_target_share": 0.01270523459169468,
+        "index_click_rate": 0.00815890827945916,
+        "index_like_rate": 0.1264084198994202,
+        "index_long_view_rate": 0.013637593571739505,
+        "index_watch_ratio": 0.057737637035493235
+      }
+    },
+    {
+      "name": "caliper_24h_exact_tab_equal_weights",
+      "specification": {
+        "name": "caliper_24h_exact_tab_equal_weights",
+        "caliper": 24,
+        "exact_tab": true,
+        "weights": "equal"
+      },
+      "users": 169,
+      "same_tab_pairs": 169,
+      "time_gap_hours": {
+        "n": 169,
+        "mean": 8.137051316568046,
+        "minimum": 0.036394722222222224,
+        "q25": 1.3572683333333333,
+        "median": 4.684386111111111,
+        "q75": 13.723194166666667,
+        "q90": 21.06589144444445,
+        "q95": 23.04557422222222,
+        "maximum": 23.89101861111111
+      },
+      "primary_record_weighted": {
+        "n": 169,
+        "estimate": -0.025341577363665175,
+        "standard_error": 0.008289378738843979,
+        "ci95_low": -0.04177904397406819,
+        "ci95_high": -0.009043010235624755,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "no_repeat_record_weighted": {
+        "n": 142,
+        "estimate": -0.0218421237342833,
+        "standard_error": 0.008919384806159763,
+        "ci95_low": -0.040083408556046946,
+        "ci95_high": -0.004373446516922186,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "maximum_pre_absolute_smd": 0.09186147465304899,
+      "pre_absolute_smd": {
+        "pre_same_tag_share": 0.0518387702003878,
+        "pre_tag_entropy": 0.09186147465304899,
+        "pre_unique_tags_log": 0.07030524214129653,
+        "pre_unique_authors_log": 0.04606876616937319,
+        "pre_click_rate": 0.023641117399471168,
+        "pre_like_rate": 0.02839846462452789,
+        "pre_long_view_rate": 0.01197061677898151,
+        "pre_watch_ratio": 0.05769289841675222,
+        "pre_records_per_batch": 0.052487728066407786
+      },
+      "maximum_index_absolute_smd": 0.14688938049521064,
+      "index_absolute_smd": {
+        "index_records": 0.13305074271354922,
+        "index_target_count": 0.14688938049521064,
+        "index_target_share": 0.05920749421675546,
+        "index_click_rate": 0.08188751953111797,
+        "index_like_rate": 0.13785450357766818,
+        "index_long_view_rate": 0.040498214854922165,
+        "index_watch_ratio": 0.004440049985819945
+      }
+    },
+    {
+      "name": "caliper_24h_exact_tab_category2",
+      "specification": {
+        "name": "caliper_24h_exact_tab_category2",
+        "caliper": 24,
+        "exact_tab": true,
+        "weights": "category2"
+      },
+      "users": 169,
+      "same_tab_pairs": 169,
+      "time_gap_hours": {
+        "n": 169,
+        "mean": 8.516880437212361,
+        "minimum": 0.036394722222222224,
+        "q25": 1.3522422222222221,
+        "median": 5.541185277777778,
+        "q75": 15.619480833333334,
+        "q90": 20.879824777777785,
+        "q95": 23.097635555555556,
+        "maximum": 23.997509166666667
+      },
+      "primary_record_weighted": {
+        "n": 169,
+        "estimate": -0.017994536188164805,
+        "standard_error": 0.00796275298328941,
+        "ci95_low": -0.03396033631514657,
+        "ci95_high": -0.002387193455311384,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "no_repeat_record_weighted": {
+        "n": 142,
+        "estimate": -0.01549937439092436,
+        "standard_error": 0.008754387771891364,
+        "ci95_low": -0.03376941672047594,
+        "ci95_high": 0.0014236427074182675,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "maximum_pre_absolute_smd": 0.08950662734368553,
+      "pre_absolute_smd": {
+        "pre_same_tag_share": 0.04879543517041669,
+        "pre_tag_entropy": 0.08950662734368553,
+        "pre_unique_tags_log": 0.07010575165577919,
+        "pre_unique_authors_log": 0.03834772863284634,
+        "pre_click_rate": 0.03905026818918388,
+        "pre_like_rate": 0.03999583841214754,
+        "pre_long_view_rate": 0.03778047580105717,
+        "pre_watch_ratio": 0.06415344705382002,
+        "pre_records_per_batch": 0.03377795483390128
+      },
+      "maximum_index_absolute_smd": 0.1994074061048571,
+      "index_absolute_smd": {
+        "index_records": 0.09269071023684686,
+        "index_target_count": 0.1994074061048571,
+        "index_target_share": 0.038674596108009864,
+        "index_click_rate": 0.06857344864770694,
+        "index_like_rate": 0.1840546010153843,
+        "index_long_view_rate": 0.04949571314386638,
+        "index_watch_ratio": 0.0069083709477571345
+      }
+    },
+    {
+      "name": "caliper_24h_exact_tab_no_time_penalty",
+      "specification": {
+        "name": "caliper_24h_exact_tab_no_time_penalty",
+        "caliper": 24,
+        "exact_tab": true,
+        "time_penalty": 0.0
+      },
+      "users": 169,
+      "same_tab_pairs": 169,
+      "time_gap_hours": {
+        "n": 169,
+        "mean": 11.559626625575278,
+        "minimum": 0.036394722222222224,
+        "q25": 3.9305191666666666,
+        "median": 11.488333333333333,
+        "q75": 18.69179527777778,
+        "q90": 22.348915944444446,
+        "q95": 23.44038638888889,
+        "maximum": 23.997509166666667
+      },
+      "primary_record_weighted": {
+        "n": 169,
+        "estimate": -0.018880351440952067,
+        "standard_error": 0.008098137474596668,
+        "ci95_low": -0.034997627996576956,
+        "ci95_high": -0.0029203985708657226,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "no_repeat_record_weighted": {
+        "n": 141,
+        "estimate": -0.015974146157649728,
+        "standard_error": 0.0089231743357781,
+        "ci95_low": -0.03316864793128268,
+        "ci95_high": 0.0010743875202574645,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "maximum_pre_absolute_smd": 0.07895121786418037,
+      "pre_absolute_smd": {
+        "pre_same_tag_share": 0.04951743218301657,
+        "pre_tag_entropy": 0.07895121786418037,
+        "pre_unique_tags_log": 0.054178970488650356,
+        "pre_unique_authors_log": 0.058220434236027165,
+        "pre_click_rate": 0.006298046136601496,
+        "pre_like_rate": 0.04973575307301381,
+        "pre_long_view_rate": 0.0025864640228661835,
+        "pre_watch_ratio": 0.05313626447432586,
+        "pre_records_per_batch": 0.04808407113249102
+      },
+      "maximum_index_absolute_smd": 0.14294592486305438,
+      "index_absolute_smd": {
+        "index_records": 0.04977727594810336,
+        "index_target_count": 0.13881244634459833,
+        "index_target_share": 0.03274035020185295,
+        "index_click_rate": 0.027541334735700196,
+        "index_like_rate": 0.14294592486305438,
+        "index_long_view_rate": 0.06856008107237276,
+        "index_watch_ratio": 0.008822826987667265
+      }
+    },
+    {
+      "name": "caliper_24h_exact_tab_index_balanced",
+      "specification": {
+        "name": "caliper_24h_exact_tab_index_balanced",
+        "caliper": 24,
+        "exact_tab": true,
+        "index_features": true
+      },
+      "users": 169,
+      "same_tab_pairs": 169,
+      "time_gap_hours": {
+        "n": 169,
+        "mean": 9.006788256081526,
+        "minimum": 0.036394722222222224,
+        "q25": 1.6365997222222222,
+        "median": 7.017466944444444,
+        "q75": 15.594134722222222,
+        "q90": 21.340877666666668,
+        "q95": 23.197025555555552,
+        "maximum": 23.997509166666667
+      },
+      "primary_record_weighted": {
+        "n": 169,
+        "estimate": -0.023829668564139893,
+        "standard_error": 0.008329827122124232,
+        "ci95_low": -0.04058974693579166,
+        "ci95_high": -0.00773872159467384,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "no_repeat_record_weighted": {
+        "n": 141,
+        "estimate": -0.02108459251369088,
+        "standard_error": 0.009090854141989372,
+        "ci95_low": -0.038817217951672915,
+        "ci95_high": -0.0032883775757557724,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "maximum_pre_absolute_smd": 0.08164855756777661,
+      "pre_absolute_smd": {
+        "pre_same_tag_share": 0.06377553882378328,
+        "pre_tag_entropy": 0.08164855756777661,
+        "pre_unique_tags_log": 0.047421967799299934,
+        "pre_unique_authors_log": 0.0552925714164308,
+        "pre_click_rate": 0.021278905887668818,
+        "pre_like_rate": 0.042101429615129006,
+        "pre_long_view_rate": 0.034354212930975,
+        "pre_watch_ratio": 0.05174934098195452,
+        "pre_records_per_batch": 0.04375725013040039
+      },
+      "maximum_index_absolute_smd": 0.15023824979357586,
+      "index_absolute_smd": {
+        "index_records": 0.010892717760276812,
+        "index_target_count": 0.12754902896351336,
+        "index_target_share": 0.07989766579613311,
+        "index_click_rate": 0.006605532159607213,
+        "index_like_rate": 0.15023824979357586,
+        "index_long_view_rate": 0.019232847264078052,
+        "index_watch_ratio": 0.000607131061345105
+      }
+    },
+    {
+      "name": "caliper_24h_exact_tab_index_full",
+      "specification": {
+        "name": "caliper_24h_exact_tab_index_full",
+        "caliper": 24,
+        "exact_tab": true,
+        "index_features": "full"
+      },
+      "users": 169,
+      "same_tab_pairs": 169,
+      "time_gap_hours": {
+        "n": 169,
+        "mean": 8.811503706443132,
+        "minimum": 0.036394722222222224,
+        "q25": 1.5359280555555554,
+        "median": 6.000403888888889,
+        "q75": 15.594134722222222,
+        "q90": 22.074048833333336,
+        "q95": 23.10732022222222,
+        "maximum": 23.997509166666667
+      },
+      "primary_record_weighted": {
+        "n": 169,
+        "estimate": -0.022428267866962583,
+        "standard_error": 0.008530034979764713,
+        "ci95_low": -0.03955194843177724,
+        "ci95_high": -0.005773638675994509,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "no_repeat_record_weighted": {
+        "n": 141,
+        "estimate": -0.02056855817255682,
+        "standard_error": 0.00904271209572027,
+        "ci95_low": -0.0382222969794656,
+        "ci95_high": -0.0030566741134692575,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "maximum_pre_absolute_smd": 0.0780217655846591,
+      "pre_absolute_smd": {
+        "pre_same_tag_share": 0.06211870814776208,
+        "pre_tag_entropy": 0.07429590601478828,
+        "pre_unique_tags_log": 0.03097791836939135,
+        "pre_unique_authors_log": 0.0780217655846591,
+        "pre_click_rate": 0.006109931070613334,
+        "pre_like_rate": 0.037007970582204876,
+        "pre_long_view_rate": 0.03160713086109823,
+        "pre_watch_ratio": 0.07146575168946415,
+        "pre_records_per_batch": 0.05757940089826584
+      },
+      "maximum_index_absolute_smd": 0.16146914212025382,
+      "index_absolute_smd": {
+        "index_records": 0.008127779205030923,
+        "index_target_count": 0.13781093319179352,
+        "index_target_share": 0.08721193019328591,
+        "index_click_rate": 0.034985409484675135,
+        "index_like_rate": 0.16146914212025382,
+        "index_long_view_rate": 0.001049304774121868,
+        "index_watch_ratio": 0.022126612069831256
+      }
+    },
+    {
+      "name": "caliper_24h_exact_tab_one_target",
+      "specification": {
+        "name": "caliper_24h_exact_tab_one_target",
+        "caliper": 24,
+        "exact_tab": true,
+        "one_target": true
+      },
+      "users": 168,
+      "same_tab_pairs": 168,
+      "time_gap_hours": {
+        "n": 168,
+        "mean": 9.992791539351852,
+        "minimum": 0.036394722222222224,
+        "q25": 1.9048349305555554,
+        "median": 8.118926250000001,
+        "q75": 17.06076402777778,
+        "q90": 22.3033575,
+        "q95": 23.44422451388889,
+        "maximum": 23.957527777777777
+      },
+      "primary_record_weighted": {
+        "n": 168,
+        "estimate": -0.02028055075759501,
+        "standard_error": 0.008413171413257689,
+        "ci95_low": -0.03651589848246962,
+        "ci95_high": -0.0033622170936158276,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "no_repeat_record_weighted": {
+        "n": 139,
+        "estimate": -0.021574169233692115,
+        "standard_error": 0.009097777872741892,
+        "ci95_low": -0.03982857943481977,
+        "ci95_high": -0.004033847730174188,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "maximum_pre_absolute_smd": 0.11252631040185705,
+      "pre_absolute_smd": {
+        "pre_same_tag_share": 0.02469404942947838,
+        "pre_tag_entropy": 0.04793952718318455,
+        "pre_unique_tags_log": 0.0447367740595957,
+        "pre_unique_authors_log": 0.02454374600030877,
+        "pre_click_rate": 0.036152243575757366,
+        "pre_like_rate": 0.0629171819484446,
+        "pre_long_view_rate": 0.047410961383287493,
+        "pre_watch_ratio": 0.11252631040185705,
+        "pre_records_per_batch": 0.009881079122206995
+      },
+      "maximum_index_absolute_smd": 0.7412164655691926,
+      "index_absolute_smd": {
+        "index_records": 0.14255198848202832,
+        "index_target_count": 0.7412164655691926,
+        "index_target_share": 0.14163350102505784,
+        "index_click_rate": 0.04746304858785686,
+        "index_like_rate": 0.1385361867561375,
+        "index_long_view_rate": 0.056771019888761036,
+        "index_watch_ratio": 0.03545059833512033
+      }
+    },
+    {
+      "name": "caliper_24h_exact_tab_both_one_target",
+      "specification": {
+        "name": "caliper_24h_exact_tab_both_one_target",
+        "caliper": 24,
+        "exact_tab": true,
+        "both_one_target": true
+      },
+      "users": 117,
+      "same_tab_pairs": 117,
+      "time_gap_hours": {
+        "n": 117,
+        "mean": 10.569963782051282,
+        "minimum": 0.036394722222222224,
+        "q25": 1.7466330555555556,
+        "median": 9.454196666666666,
+        "q75": 18.650845277777776,
+        "q90": 22.32737566666667,
+        "q95": 23.486720833333333,
+        "maximum": 23.903863333333334
+      },
+      "primary_record_weighted": {
+        "n": 117,
+        "estimate": -0.01943725614237585,
+        "standard_error": 0.008315090581372468,
+        "ci95_low": -0.03618656623590691,
+        "ci95_high": -0.0037002664999561206,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "no_repeat_record_weighted": {
+        "n": 99,
+        "estimate": -0.02263720414355027,
+        "standard_error": 0.009181043000162438,
+        "ci95_low": -0.04158450138724268,
+        "ci95_high": -0.005159075859694702,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "maximum_pre_absolute_smd": 0.1556220595018851,
+      "pre_absolute_smd": {
+        "pre_same_tag_share": 0.09191765772820631,
+        "pre_tag_entropy": 0.12252475401197037,
+        "pre_unique_tags_log": 0.09349717050135144,
+        "pre_unique_authors_log": 0.05361413558477363,
+        "pre_click_rate": 0.0410478402941265,
+        "pre_like_rate": 0.08155188721179635,
+        "pre_long_view_rate": 0.03644547931050215,
+        "pre_watch_ratio": 0.1556220595018851,
+        "pre_records_per_batch": 0.07675170488962098
+      },
+      "maximum_index_absolute_smd": 0.17316726560247325,
+      "index_absolute_smd": {
+        "index_records": 0.0789857991254758,
+        "index_target_count": 0.0,
+        "index_target_share": 0.12216163178110279,
+        "index_click_rate": 0.05821127688605928,
+        "index_like_rate": 0.17316726560247325,
+        "index_long_view_rate": 0.06797097144486938,
+        "index_watch_ratio": 0.04204917779721471
+      }
+    },
+    {
+      "name": "caliper_24h_exact_tab_index_one_target",
+      "specification": {
+        "name": "caliper_24h_exact_tab_index_one_target",
+        "caliper": 24,
+        "exact_tab": true,
+        "index_features": true,
+        "one_target": true
+      },
+      "users": 168,
+      "same_tab_pairs": 168,
+      "time_gap_hours": {
+        "n": 168,
+        "mean": 9.882364050925926,
+        "minimum": 0.036394722222222224,
+        "q25": 1.9453738888888887,
+        "median": 8.109786527777779,
+        "q75": 16.91718388888889,
+        "q90": 22.33434125,
+        "q95": 23.44422451388889,
+        "maximum": 23.957527777777777
+      },
+      "primary_record_weighted": {
+        "n": 168,
+        "estimate": -0.02029318047473609,
+        "standard_error": 0.008630273743489883,
+        "ci95_low": -0.03713461993608542,
+        "ci95_high": -0.0027138451448726975,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "no_repeat_record_weighted": {
+        "n": 139,
+        "estimate": -0.02120257763742192,
+        "standard_error": 0.009387338595925455,
+        "ci95_low": -0.03974690797067385,
+        "ci95_high": -0.0024741704136145475,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "maximum_pre_absolute_smd": 0.1188589514729374,
+      "pre_absolute_smd": {
+        "pre_same_tag_share": 0.03534934896461002,
+        "pre_tag_entropy": 0.04771468260082834,
+        "pre_unique_tags_log": 0.04019027520787779,
+        "pre_unique_authors_log": 0.020843324522728916,
+        "pre_click_rate": 0.03807231866931129,
+        "pre_like_rate": 0.06399193444317754,
+        "pre_long_view_rate": 0.05174497306796884,
+        "pre_watch_ratio": 0.1188589514729374,
+        "pre_records_per_batch": 0.006568907363265624
+      },
+      "maximum_index_absolute_smd": 0.7412164655691926,
+      "index_absolute_smd": {
+        "index_records": 0.09003979637174557,
+        "index_target_count": 0.7412164655691926,
+        "index_target_share": 0.23754825709953542,
+        "index_click_rate": 0.05012397349954521,
+        "index_like_rate": 0.10075283207066738,
+        "index_long_view_rate": 0.054807360660750905,
+        "index_watch_ratio": 0.05867945927719277
+      }
+    },
+    {
+      "name": "caliper_24h_exact_tab_index_full_both_one_target",
+      "specification": {
+        "name": "caliper_24h_exact_tab_index_full_both_one_target",
+        "caliper": 24,
+        "exact_tab": true,
+        "index_features": "full",
+        "both_one_target": true
+      },
+      "users": 117,
+      "same_tab_pairs": 117,
+      "time_gap_hours": {
+        "n": 117,
+        "mean": 9.847382250712249,
+        "minimum": 0.036394722222222224,
+        "q25": 1.5359280555555554,
+        "median": 8.068802222222223,
+        "q75": 17.311231944444444,
+        "q90": 22.320817333333334,
+        "q95": 23.409681388888888,
+        "maximum": 23.903863333333334
+      },
+      "primary_record_weighted": {
+        "n": 117,
+        "estimate": -0.018840309885672767,
+        "standard_error": 0.009487430257964783,
+        "ci95_low": -0.038078432332337105,
+        "ci95_high": -0.0001724708504613583,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "no_repeat_record_weighted": {
+        "n": 99,
+        "estimate": -0.022419521800358753,
+        "standard_error": 0.01075882219626333,
+        "ci95_low": -0.04414861777252578,
+        "ci95_high": -0.0017669034033461904,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "maximum_pre_absolute_smd": 0.15523897414610352,
+      "pre_absolute_smd": {
+        "pre_same_tag_share": 0.12091681686109294,
+        "pre_tag_entropy": 0.08918598757779618,
+        "pre_unique_tags_log": 0.042602258008694244,
+        "pre_unique_authors_log": 0.021059110754538195,
+        "pre_click_rate": 0.04033867520135915,
+        "pre_like_rate": 0.0630311735098642,
+        "pre_long_view_rate": 0.03830072650402173,
+        "pre_watch_ratio": 0.15523897414610352,
+        "pre_records_per_batch": 0.006110820798413121
+      },
+      "maximum_index_absolute_smd": 0.16171051964075156,
+      "index_absolute_smd": {
+        "index_records": 0.011755067060473742,
+        "index_target_count": 0.0,
+        "index_target_share": 0.024438120998061728,
+        "index_click_rate": 0.04330725025599964,
+        "index_like_rate": 0.16171051964075156,
+        "index_long_view_rate": 0.047214971596858675,
+        "index_watch_ratio": 0.030267473512631923
+      }
+    },
+    {
+      "name": "nearest_clock_24h_exact_tab",
+      "specification": {
+        "name": "nearest_clock_24h_exact_tab",
+        "caliper": 24,
+        "exact_tab": true,
+        "nearest_clock": true
+      },
+      "users": 169,
+      "same_tab_pairs": 169,
+      "time_gap_hours": {
+        "n": 169,
+        "mean": 5.816255802103878,
+        "minimum": 0.036394722222222224,
+        "q25": 0.7342719444444444,
+        "median": 2.3629380555555555,
+        "q75": 9.453470277777777,
+        "q90": 16.903772055555557,
+        "q95": 21.177144111111108,
+        "maximum": 23.89101861111111
+      },
+      "primary_record_weighted": {
+        "n": 169,
+        "estimate": 4.9220516821830286e-05,
+        "standard_error": 0.009275130666240501,
+        "ci95_low": -0.018246745517011678,
+        "ci95_high": 0.018167370925651013,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "no_repeat_record_weighted": {
+        "n": 140,
+        "estimate": 0.009668225816984314,
+        "standard_error": 0.009971966703826439,
+        "ci95_low": -0.010709547696872483,
+        "ci95_high": 0.02888683639073471,
+        "fixed_match_user_bootstrap_repetitions": 5000
+      },
+      "maximum_pre_absolute_smd": 0.11477002960537969,
+      "pre_absolute_smd": {
+        "pre_same_tag_share": 0.08422132774846042,
+        "pre_tag_entropy": 0.11477002960537969,
+        "pre_unique_tags_log": 0.07549364683956215,
+        "pre_unique_authors_log": 0.034794960932745846,
+        "pre_click_rate": 0.012006978016919032,
+        "pre_like_rate": 0.03195172620001339,
+        "pre_long_view_rate": 0.01561837187608317,
+        "pre_watch_ratio": 0.009071591362701789,
+        "pre_records_per_batch": 0.005598357480260208
+      },
+      "maximum_index_absolute_smd": 0.24527186497810885,
+      "index_absolute_smd": {
+        "index_records": 0.1095862666050848,
+        "index_target_count": 0.24527186497810885,
+        "index_target_share": 0.14573982406422933,
+        "index_click_rate": 0.006098811770512671,
+        "index_like_rate": 0.17010590985282412,
+        "index_long_view_rate": 0.026603573302140436,
+        "index_watch_ratio": 0.014589382531113321
+      }
+    }
+  ],
+  "calendar_primary_outcomes": {
+    "record_weighted": {
+      "n": 169,
+      "estimate": -0.023829668564139893,
+      "standard_error": 0.008329827122124232,
+      "ci95_low": -0.040304158039636204,
+      "ci95_high": -0.00824590939256253,
+      "fixed_match_user_bootstrap_repetitions": 10000
+    },
+    "equal_batch_weighted": {
+      "n": 169,
+      "estimate": -0.026052116850933418,
+      "standard_error": 0.010774102549587198,
+      "ci95_low": -0.04787656467464159,
+      "ci95_high": -0.005565885872838541,
+      "fixed_match_user_bootstrap_repetitions": 10000
+    },
+    "fixed_20_records": {
+      "n": 167,
+      "estimate": -0.02366237597045331,
+      "standard_error": 0.009390052588422173,
+      "ci95_low": -0.04245808949696067,
+      "ci95_high": -0.0057123111877380416,
+      "fixed_match_user_bootstrap_repetitions": 10000
+    },
+    "fixed_30_records": {
+      "n": 154,
+      "estimate": -0.02931093719271059,
+      "standard_error": 0.008114468419320463,
+      "ci95_low": -0.04553340109990356,
+      "ci95_high": -0.013974165772195332,
+      "fixed_match_user_bootstrap_repetitions": 10000
+    },
+    "pre_period_placebo": {
+      "n": 169,
+      "estimate": 0.013339998611166715,
+      "standard_error": 0.007984470822210033,
+      "ci95_low": -0.0019851243996702487,
+      "ci95_high": 0.028395452895007087,
+      "fixed_match_user_bootstrap_repetitions": 10000
+    },
+    "record_count_did": {
+      "n": 169,
+      "estimate": -1.0059171597633136,
+      "standard_error": 0.7399889310121993,
+      "ci95_low": -2.4616863905325443,
+      "ci95_high": 0.4378698224852071,
+      "fixed_match_user_bootstrap_repetitions": 10000
+    },
+    "truncated_before_repeat": {
+      "n": 158,
+      "estimate": -0.021994679152782755,
+      "standard_error": 0.009771783534228229,
+      "ci95_low": -0.04087716243422353,
+      "ci95_high": -0.0026074304874493114,
+      "fixed_match_user_bootstrap_repetitions": 10000
+    },
+    "no_repeat_record_weighted": {
+      "n": 141,
+      "estimate": -0.02108459251369088,
+      "standard_error": 0.009090854141989372,
+      "ci95_low": -0.03939843584099938,
+      "ci95_high": -0.0035624534748514678,
+      "fixed_match_user_bootstrap_repetitions": 10000
+    }
+  },
+  "calendar_primary_repeat_feedback_timing": {
+    "event": {
+      "0": 142,
+      "1": 11,
+      "2": 7,
+      "3": 4,
+      "4": 2,
+      "5": 3
+    },
+    "control": {
+      "0": 167,
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 0,
+      "5": 1
+    },
+    "definition": "0 means no repeat explicit negative feedback in the next five batches; 1--5 is the first batch containing repeat feedback."
+  },
+  "calendar_primary_subsampling_inference": {
+    "n_power_0.8": {
+      "full_n": 169,
+      "subsample_m": 61,
+      "repetitions": 5000,
+      "estimate": -0.023829668564139896,
+      "ci95_low": -0.03635843193888344,
+      "ci95_high": -0.010925304665236028,
+      "subsample_mean": -0.024259691219745385
+    },
+    "n_power_0.9": {
+      "full_n": 169,
+      "subsample_m": 101,
+      "repetitions": 5000,
+      "estimate": -0.023829668564139896,
+      "ci95_low": -0.03374174298423625,
+      "ci95_high": -0.013639699051525562,
+      "subsample_mean": -0.02400925350403205
+    }
+  },
+  "alternative_all_candidate_mean": {
+    "n": 169,
+    "estimate": -0.023249935166691,
+    "standard_error": 0.008286828964761333,
+    "ci95_low": -0.03955660594993168,
+    "ci95_high": -0.007027791021839746,
+    "fixed_match_user_bootstrap_repetitions": 10000,
+    "estimator": "Equal user weight; within each user, equal mean over all eligible <=24 h same-tab historical candidates.",
+    "candidate_rows": 3905,
+    "median_candidates_per_user": 12.0
+  },
+  "outputs": {
+    "pairs": "F:\\jp\\chuanmei\\outputs\\review_round2\\round2_calendar_primary_pairs.parquet",
+    "specification_table": "F:\\jp\\chuanmei\\tables\\table_review_round2_matching_specs.csv",
+    "outcome_table": "F:\\jp\\chuanmei\\tables\\table_review_round2_outcomes.csv",
+    "event_time_table": "F:\\jp\\chuanmei\\tables\\table_review_round2_event_time.csv"
+  }
+}
