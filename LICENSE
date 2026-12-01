@@ -26,5 +26,5 @@ This repository contains author-generated analysis code and compact aggregate
 derived outputs only. The underlying KuaiRand-1K logs and supplementary category
 files are third-party public datasets released by Gao et al. under their own
 license (CC BY-SA 4.0) at https://kuairand.com/,
-https://doi.org/10.5281/zenodo.10439422, and
+https://zenodo.org/records/10439422, and
 https://doi.org/10.5281/zenodo.18159199.

@@ -16,7 +16,7 @@ All raw data analyzed in this study are third-party, publicly released, de-ident
 1. **KuaiRand-1K Interaction Logs and Item Metadata** (Gao et al., CIKM 2022, https://doi.org/10.1145/3511808.3557624):
    - Project portal: https://kuairand.com/
    - Official GitHub repository: https://github.com/chongminggao/KuaiRand
-   - Persistent Zenodo archive: https://doi.org/10.5281/zenodo.10439422
+   - Zenodo archive: https://zenodo.org/records/10439422
    - Exact files used:
      - `log_standard_4_08_to_4_21_1k.csv`
      - `log_standard_4_22_to_5_08_1k.csv`
