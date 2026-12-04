@@ -25,6 +25,8 @@ ROUND3_JSON = ROOT / "outputs" / "review_round3" / "review_round3_analysis.json"
 
 def build_fig2() -> Path:
     specs = pl.read_csv(TABLE_DIR / "table_review_round2_key_specs.csv")
+    outcomes = pl.read_csv(TABLE_DIR / "table_review_round2_outcomes.csv")
+    focal_out = outcomes.filter(pl.col("outcome") == "record_weighted").row(0, named=True)
     key_names = [
         "current_reconstructed",
         "caliper_2h",
@@ -61,6 +63,15 @@ def build_fig2() -> Path:
             .replace_strict({name: i for i, name in enumerate(key_names)})
             .cast(pl.Int64)
             .alias("ord"),
+            # Harmonize the focal row's fixed-pair bootstrap CI with Fig 4B (10,000 draws, seed 20260805)
+            pl.when(pl.col("specification") == "caliper_24h_exact_tab_index_balanced")
+            .then(pl.lit(float(focal_out["ci95_low"])))
+            .otherwise(pl.col("ci95_low"))
+            .alias("ci95_low"),
+            pl.when(pl.col("specification") == "caliper_24h_exact_tab_index_balanced")
+            .then(pl.lit(float(focal_out["ci95_high"])))
+            .otherwise(pl.col("ci95_high"))
+            .alias("ci95_high"),
         )
         .sort("ord")
     )
